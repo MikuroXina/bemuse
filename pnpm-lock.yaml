@@ -781,7 +781,7 @@ importers:
         version: 0.4.1(@standard-schema/spec@1.1.0)(hono@4.13.20)
       '@hono/valibot-validator':
         specifier: ^0.6.1
-        version: 0.6.2(hono@4.13.20)(valibot@1.5.0(typescript@6.0.3))
+        version: 0.6.3(hono@4.13.20)(valibot@1.5.0(typescript@6.0.3))
       '@mikuroxina/scoreboard-types':
         specifier: workspace:*
         version: link:../scoreboard-types
@@ -2805,8 +2805,8 @@ packages:
       '@standard-schema/spec': ^1.0.0
       hono: '>=4.11.2'
 
-  '@hono/valibot-validator@0.6.2':
-    resolution: {integrity: sha512-glBQW4okjgX4iabeaQXqwa79aGuZovxHMZTuWyCnoWyWH6v0z06OKnwvnHygZaIEeOgtXB29aCzIqQTUhU5yvg==}
+  '@hono/valibot-validator@0.6.3':
+    resolution: {integrity: sha512-deqZCCvP4xrI0f+1otHc0ZoaQthWXJq8hzDFhRYYDfk+h7ErlNmFqMjImKlc7XH2GoeoTMVYzUYwCsprACSA+A==}
     peerDependencies:
       hono: '>=3.9.0'
       valibot: ^1.0.0 || ^1.0.0-beta.4 || ^1.0.0-rc
@@ -13556,7 +13556,7 @@ snapshots:
       '@standard-schema/spec': 1.1.0
       hono: 4.13.20
 
-  '@hono/valibot-validator@0.6.2(hono@4.13.20)(valibot@1.5.0(typescript@6.0.3))':
+  '@hono/valibot-validator@0.6.3(hono@4.13.20)(valibot@1.5.0(typescript@6.0.3))':
     dependencies:
       hono: 4.13.20
       valibot: 1.5.0(typescript@6.0.3)
